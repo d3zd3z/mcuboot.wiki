@@ -1,10 +1,10 @@
 # MCUboot Project Charter
 
-1) Mission of the MCUboot Project
+1)  Mission of the MCUboot Project
 
-The MCUboot Project seeks to produce, develop and maintain an
-open-source reference secure bootloader for microcontroller-based
-systems.
+    The MCUboot Project seeks to produce, develop and maintain an
+    open-source reference secure bootloader for microcontroller-based
+    systems.
 
 2) Membership
 

@@ -5,5 +5,5 @@ mcuboot-board@groups.io.
 
 The following are current members of the project:
 
-- [[[images/arm.jpg]]](https://www.arm.com/)
-- [[[images/300px-Logo_linaro.png]]](https://www.linaro.org/)
+- [<img src="images/arm.jpg" width="255">](https://www.arm.com/)
+- [<img src="images/330px-Logo_linaro.png" width="255">](https://www.linaro.org/)

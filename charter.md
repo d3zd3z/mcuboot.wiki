@@ -69,15 +69,15 @@ systems.
 
 # 4)  Conduct of Board Meetings
 
-    1.  Board meetings will be limited to the Governing Board
-        representatives and follow the requirements for quorum and
-        voting outlined in this Charter. The Governing Board may allow
-        invited guests to attend Board meetings as observers.
+1.  Board meetings will be limited to the Governing Board
+    representatives and follow the requirements for quorum and
+    voting outlined in this Charter. The Governing Board may allow
+    invited guests to attend Board meetings as observers.
 
-    2.  Board meetings will be confidential unless approved by the
-        Governing Board. The Governing Board should encourage
-        transparency, including publication of non-confidential minutes
-        within a reasonable time following their approval.
+2.  Board meetings will be confidential unless approved by the
+    Governing Board. The Governing Board should encourage
+    transparency, including publication of non-confidential minutes
+    within a reasonable time following their approval.
 
 # 5)  Quorum and Voting
 

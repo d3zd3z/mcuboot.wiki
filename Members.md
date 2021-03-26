@@ -11,18 +11,21 @@ The following are current members of the project:
 </a>
 <figcaption>arm</figcaption>
 </figure>
+<hr>
 <figure>
 <a href="https://www.linaro.org/">
 <img src="images/330px-Logo_linaro.png" width="255">
 </a>
 <figcaption>Linaro</figcaption>
 </figure>
+<hr>
 <figure>
 <a href="https://www.arm.com/">
 <img src="images/st.jpg" width="255">
 </a>
 <figcaption>ST</figcaption>
 </figure>
+<hr>
 <figure>
 <a href="https://www.cypress.com/">
 <img src="images/cypress.png" width="255">

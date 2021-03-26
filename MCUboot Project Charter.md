@@ -1,5 +1,3 @@
-# MCUboot Project Charter
-
 1)  Mission of the MCUboot Project
 
     The MCUboot Project seeks to produce, develop and maintain an
